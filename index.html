@@ -4,7 +4,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Delta Digitization</title>
+<title>Delta Digitization | Photo Scanning in Northeast Ohio &amp; Findlay</title>
+<meta name="description" content="Delta Digitization is a locally owned photo and album digitization business serving Northeast Ohio and Findlay, Ohio. Preserve family memories with local service and seasonal VHS transfers." />
+
 <style>
 :root{
   --navy:#0D3568;
@@ -18,15 +20,18 @@
   --border:#D3E9FC;
   --shadow:0 18px 45px rgba(13,53,104,.16);
 }
+
 *{box-sizing:border-box;margin:0;padding:0}
+
 body{
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:Arial,Helvetica,sans-serif;
   background:
-    radial-gradient(circle at top left, rgba(87,169,242,.28), transparent 35%),
+    radial-gradient(circle at top left,rgba(87,169,242,.28),transparent 35%),
     linear-gradient(180deg,#F7FBFF,#EAF5FF 70%,#FFFFFF);
   color:var(--text);
   min-height:100vh;
 }
+
 .mock-browser{
   max-width:1280px;
   margin:28px auto;
@@ -36,13 +41,15 @@ body{
   box-shadow:0 30px 80px rgba(13,53,104,.22);
   border:1px solid #D6EAFE;
 }
-.sale{
+
+.service-banner{
   background:linear-gradient(90deg,var(--navy),var(--blue));
   color:white;
   text-align:center;
   padding:10px 16px;
   font-weight:900;
 }
+
 header{
   background:white;
   display:flex;
@@ -54,11 +61,13 @@ header{
   top:0;
   z-index:5;
 }
+
 .logo-block{
   display:flex;
   align-items:center;
   gap:12px;
 }
+
 .logo-mark{
   width:48px;
   height:48px;
@@ -71,12 +80,14 @@ header{
   font-size:22px;
   box-shadow:0 8px 20px rgba(13,53,104,.22);
 }
+
 .logo h1{
   font-size:27px;
   color:var(--navy);
   line-height:1;
   letter-spacing:-.7px;
 }
+
 .logo p{
   color:var(--muted);
   font-size:12px;
@@ -85,12 +96,14 @@ header{
   letter-spacing:1.1px;
   font-weight:800;
 }
+
 .tabs{
   display:flex;
   gap:8px;
   flex-wrap:wrap;
   justify-content:flex-end;
 }
+
 .tab{
   border:0;
   background:#F1F8FF;
@@ -101,32 +114,41 @@ header{
   cursor:pointer;
   border:1px solid #D7ECFF;
 }
+
 .tab.active{
   background:var(--navy);
   color:white;
   box-shadow:0 8px 18px rgba(13,53,104,.22);
 }
+
 .quote-tab{
   background:var(--blue);
   color:white;
   border-color:var(--blue);
 }
+
 .page{
   display:none;
   min-height:680px;
   animation:fade .22s ease-in-out;
 }
+
 .page.active{display:block}
-@keyframes fade{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
-.inner{
-  padding:42px 44px 52px;
+
+@keyframes fade{
+  from{opacity:.55;transform:translateY(4px)}
+  to{opacity:1;transform:translateY(0)}
 }
+
+.inner{padding:42px 44px 52px}
+
 .hero{
   display:grid;
   grid-template-columns:1.05fr .95fr;
   gap:36px;
   align-items:center;
 }
+
 .eyebrow{
   display:inline-block;
   color:var(--navy);
@@ -140,6 +162,7 @@ header{
   font-weight:900;
   margin-bottom:16px;
 }
+
 h2.hero-title{
   font-size:58px;
   color:var(--navy);
@@ -147,13 +170,21 @@ h2.hero-title{
   letter-spacing:-2px;
   margin-bottom:18px;
 }
+
 .lead{
   font-size:19px;
   color:#455E76;
   max-width:640px;
   margin-bottom:22px;
 }
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+
+.pills{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:26px;
+}
+
 .pill{
   background:white;
   border:1px solid var(--border);
@@ -163,7 +194,13 @@ h2.hero-title{
   font-weight:900;
   box-shadow:0 5px 14px rgba(13,53,104,.07);
 }
-.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+
+.btn-row{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
 .btn{
   display:inline-block;
   padding:15px 22px;
@@ -172,19 +209,31 @@ h2.hero-title{
   text-decoration:none;
   cursor:pointer;
 }
-.btn.primary{background:var(--navy);color:white;box-shadow:0 7px 0 #082649}
-.btn.secondary{background:white;color:var(--navy);border:2px solid var(--navy)}
+
+.btn.primary{
+  background:var(--navy);
+  color:white;
+  box-shadow:0 7px 0 #082649;
+}
+
+.btn.secondary{
+  background:white;
+  color:var(--navy);
+  border:2px solid var(--navy);
+}
+
 .hero-art{
   min-height:460px;
   border-radius:32px;
   background:
-    radial-gradient(circle at 80% 15%, rgba(87,169,242,.35), transparent 22%),
+    radial-gradient(circle at 80% 15%,rgba(87,169,242,.35),transparent 22%),
     linear-gradient(135deg,#FFFFFF,#DFF0FF);
   border:1px solid var(--border);
   position:relative;
   overflow:hidden;
   box-shadow:var(--shadow);
 }
+
 .photo{
   position:absolute;
   background:white;
@@ -193,6 +242,7 @@ h2.hero-title{
   border-radius:10px;
   box-shadow:0 18px 38px rgba(13,53,104,.22);
 }
+
 .photo:before{
   content:"";
   display:block;
@@ -202,22 +252,62 @@ h2.hero-title{
     radial-gradient(circle at 66% 35%,#C88454 0 12%,transparent 13%),
     linear-gradient(135deg,#A4C6E8,#F8D4AF 55%,#78A8D6);
 }
-.photo.one{width:245px;height:280px;left:58px;top:70px;transform:rotate(-9deg)}
-.photo.two{width:255px;height:292px;right:52px;top:92px;transform:rotate(8deg)}
-.vhs{
-  width:290px;height:154px;background:#18385D;border-radius:18px;
-  position:absolute;left:155px;bottom:42px;
-  padding:18px;box-shadow:0 20px 42px rgba(13,53,104,.28);
+
+.photo.one{
+  width:245px;
+  height:280px;
+  left:58px;
+  top:70px;
+  transform:rotate(-9deg);
 }
-.vhs-label{background:white;color:var(--navy);font-weight:900;border-radius:9px;height:52px;padding:13px;margin-bottom:18px}
+
+.photo.two{
+  width:255px;
+  height:292px;
+  right:52px;
+  top:92px;
+  transform:rotate(8deg);
+}
+
+.vhs{
+  width:290px;
+  height:154px;
+  background:#18385D;
+  border-radius:18px;
+  position:absolute;
+  left:155px;
+  bottom:42px;
+  padding:18px;
+  box-shadow:0 20px 42px rgba(13,53,104,.28);
+}
+
+.vhs-label{
+  background:white;
+  color:var(--navy);
+  font-weight:900;
+  border-radius:9px;
+  height:52px;
+  padding:13px;
+  margin-bottom:18px;
+}
+
 .reels{display:flex;justify-content:space-between}
-.reel{width:44px;height:44px;border-radius:50%;background:#4E78A7;border:8px solid #B7D9F8}
+
+.reel{
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#4E78A7;
+  border:8px solid #B7D9F8;
+}
+
 .trust{
   display:grid;
   grid-template-columns:repeat(4,1fr);
   gap:12px;
   margin-top:30px;
 }
+
 .trust div{
   background:var(--navy);
   color:white;
@@ -226,11 +316,32 @@ h2.hero-title{
   text-align:center;
   font-weight:900;
 }
-.section-head{text-align:center;margin-bottom:28px}
-.section-head h2{font-size:42px;color:var(--navy);letter-spacing:-1px;margin-bottom:8px}
-.section-head p{font-size:18px;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+
+.section-head{
+  text-align:center;
+  margin-bottom:28px;
+}
+
+.section-head h2{
+  font-size:42px;
+  color:var(--navy);
+  letter-spacing:-1px;
+  margin-bottom:8px;
+}
+
+.section-head p{
+  font-size:18px;
+  color:var(--muted);
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
 .cards.four{grid-template-columns:repeat(4,1fr)}
+
 .card{
   background:white;
   border:1px solid var(--border);
@@ -240,35 +351,97 @@ h2.hero-title{
   position:relative;
   overflow:hidden;
 }
+
 .card:before{
   content:"";
   position:absolute;
-  top:0;left:0;right:0;height:7px;
+  top:0;
+  left:0;
+  right:0;
+  height:7px;
   background:linear-gradient(90deg,var(--navy),var(--blue));
 }
+
 .icon{
-  width:58px;height:58px;border-radius:18px;background:var(--light);
-  display:grid;place-items:center;font-size:28px;margin-bottom:16px;
+  width:58px;
+  height:58px;
+  border-radius:18px;
+  background:var(--light);
+  display:grid;
+  place-items:center;
+  font-size:28px;
+  margin-bottom:16px;
 }
-.card h3{font-size:24px;color:var(--navy);margin-bottom:9px}
-.card p{color:var(--muted);margin-bottom:13px}
-.price{font-size:22px;font-weight:900;color:var(--blue)}
+
+.card h3{
+  font-size:24px;
+  color:var(--navy);
+  margin-bottom:9px;
+}
+
+.card p{
+  color:var(--muted);
+  margin-bottom:13px;
+}
+
+.price{
+  font-size:22px;
+  font-weight:900;
+  color:var(--blue);
+}
+
 .step-number{
-  width:44px;height:44px;border-radius:50%;background:var(--navy);color:white;
-  display:grid;place-items:center;font-weight:900;margin-bottom:14px;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:var(--navy);
+  color:white;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  margin-bottom:14px;
 }
-.price-card .big{font-size:36px;color:var(--navy);font-weight:900;margin-bottom:6px}
-.badge{display:inline-block;background:var(--blue);color:white;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:900;margin-bottom:10px}
-.recommended{border:2px solid var(--blue);transform:translateY(-7px)}
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+
+.price-card .big{
+  font-size:36px;
+  color:var(--navy);
+  font-weight:900;
+  margin-bottom:6px;
+}
+
+.badge{
+  display:inline-block;
+  background:var(--blue);
+  color:white;
+  padding:5px 10px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:900;
+  margin-bottom:10px;
+}
+
+.recommended{
+  border:2px solid var(--blue);
+  transform:translateY(-7px);
+}
+
+.compare{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+}
+
 .compare-img{
-  height:255px;border-radius:18px;margin-bottom:16px;
+  height:255px;
+  border-radius:18px;
+  margin-bottom:16px;
   background:
     radial-gradient(circle at 36% 35%,#8E6450 0 12%,transparent 13%),
     radial-gradient(circle at 65% 35%,#6F5948 0 12%,transparent 13%),
     linear-gradient(135deg,#9A9187,#BFAE91);
   filter:sepia(.35) contrast(.85);
 }
+
 .compare-img.after{
   filter:none;
   background:
@@ -276,10 +449,22 @@ h2.hero-title{
     radial-gradient(circle at 65% 35%,#C88454 0 12%,transparent 13%),
     linear-gradient(135deg,#93C2ED,#EAF5FF 55%,#BFDDF7);
 }
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+}
+
 ul{padding-left:20px;color:var(--muted)}
 li{margin-bottom:8px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+}
+
 .form-card{
   background:var(--navy);
   color:white;
@@ -287,8 +472,17 @@ li{margin-bottom:8px}
   padding:30px;
   box-shadow:var(--shadow);
 }
-.form-card h2{font-size:34px;margin-bottom:8px}
-.form-card p{color:#DCEFFF;margin-bottom:18px}
+
+.form-card h2{
+  font-size:34px;
+  margin-bottom:8px;
+}
+
+.form-card p{
+  color:#DCEFFF;
+  margin-bottom:18px;
+}
+
 input,select,textarea{
   width:100%;
   border:0;
@@ -297,8 +491,23 @@ input,select,textarea{
   margin-bottom:12px;
   font-size:15px;
 }
-textarea{min-height:104px;resize:vertical}
-.submit{background:var(--blue);color:white;border:0;width:100%;border-radius:13px;padding:15px;font-weight:900;font-size:16px}
+
+textarea{
+  min-height:104px;
+  resize:vertical;
+}
+
+.submit{
+  background:var(--blue);
+  color:white;
+  border:0;
+  width:100%;
+  border-radius:13px;
+  padding:15px;
+  font-weight:900;
+  font-size:16px;
+}
+
 .footer{
   background:var(--navy);
   color:white;
@@ -309,10 +518,22 @@ textarea{min-height:104px;resize:vertical}
   flex-wrap:wrap;
   align-items:center;
 }
-.footer p{color:#DCEFFF}
-.small-links{display:flex;gap:14px;flex-wrap:wrap}
-.small-links button{background:transparent;border:0;color:#DCEFFF;font-weight:800;cursor:pointer}
 
+.footer p{color:#DCEFFF}
+
+.small-links{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.small-links button{
+  background:transparent;
+  border:0;
+  color:#DCEFFF;
+  font-weight:800;
+  cursor:pointer;
+}
 
 .before-after-grid{
   display:grid;
@@ -389,10 +610,7 @@ textarea{min-height:104px;resize:vertical}
   font-size:15px;
 }
 
-
-.form-field{
-  margin-bottom:12px;
-}
+.form-field{margin-bottom:12px}
 
 .form-field label{
   display:block;
@@ -402,10 +620,7 @@ textarea{min-height:104px;resize:vertical}
   font-size:14px;
 }
 
-.form-card .submit{
-  cursor:pointer;
-}
-
+.form-card .submit{cursor:pointer}
 
 .hero-art svg{
   width:100%;
@@ -413,14 +628,12 @@ textarea{min-height:104px;resize:vertical}
   display:block;
 }
 
-
 .hero-art img{
   width:100%;
   height:100%;
   display:block;
   object-fit:cover;
 }
-
 
 .form-trust-line{
   background:rgba(255,255,255,.12);
@@ -439,7 +652,6 @@ textarea{min-height:104px;resize:vertical}
   text-align:center;
 }
 
-
 .logo-mark-img{
   width:48px;
   height:48px;
@@ -453,7 +665,10 @@ textarea{min-height:104px;resize:vertical}
   .mock-browser{margin:0;border-radius:0}
   header{padding:16px 20px}
   .inner{padding:28px 18px 40px}
-  .hero,.cards,.cards.four,.compare,.about-grid,.form-grid,.trust,.before-after-grid,.ba-pair{grid-template-columns:1fr}
+  .hero,.cards,.cards.four,.compare,.about-grid,
+  .form-grid,.trust,.before-after-grid,.ba-pair{
+    grid-template-columns:1fr;
+  }
   h2.hero-title{font-size:42px}
   .hero-art{min-height:365px}
   .photo.one{width:195px;height:230px;left:32px;top:50px}
@@ -463,6 +678,7 @@ textarea{min-height:104px;resize:vertical}
   .ba-slot img{height:260px}
 }
 </style>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -480,12 +696,17 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1379087847441267&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="shortcut icon" href="favicon.ico">
 </head>
+
 <body>
 <div class="mock-browser">
-  <div class="sale">Summer Sale — Save 15% on your next order</div>
+
+  <div class="service-banner">
+    Proudly Serving Northeast Ohio &amp; Findlay, Ohio
+  </div>
 
   <header>
     <div class="logo-block">
@@ -495,159 +716,345 @@ src="https://www.facebook.com/tr?id=1379087847441267&ev=PageView&noscript=1"
         <p>Photos • Albums • VHS</p>
       </div>
     </div>
+
     <div class="tabs">
       <button class="tab active" data-page="home">Home</button>
       <button class="tab" data-page="how">How It Works</button>
       <button class="tab" data-page="pricing">Pricing</button>
-      <button class="tab" data-page="before">Before & After</button>
+      <button class="tab" data-page="before">Before &amp; After</button>
       <button class="tab" data-page="about">About Us</button>
       <button class="tab quote-tab" data-page="quote">Free Quote</button>
     </div>
   </header>
 
   <main>
+
+    <!-- HOME PAGE -->
     <section class="page active" id="home">
       <div class="inner">
         <div class="hero">
           <div>
-            <div class="eyebrow">Locally Owned Business Operated in Northeast Ohio</div>
-            <h2 class="hero-title">Preserve your family memories before they fade.</h2>
-            <p class="lead">Old photos, albums, and VHS tapes should not stay hidden in a box. Delta Digitization turns them into digital files you can save, share, and enjoy for years to come.</p>
+            <div class="eyebrow">
+              Locally Owned &amp; Operated in Northeast Ohio and Findlay, Ohio
+            </div>
+
+            <h2 class="hero-title">
+              Preserve your family memories before they fade.
+            </h2>
+
+            <p class="lead">
+              Old photos, albums, and VHS tapes should not stay hidden in a box.
+              Delta Digitization turns them into digital files you can save,
+              share, and enjoy for years to come. We proudly serve families
+              in Northeast Ohio and Findlay, Ohio, with local photo
+              digitization and seasonal VHS transfer services in Northeast Ohio.
+            </p>
+
             <div class="pills">
               <div class="pill">Photos start at $0.30</div>
-              <div class="pill">VHS $5 / 30 minutes</div>
+              <div class="pill">VHS $5 / 30 minutes (seasonal)</div>
               <div class="pill">No shipping needed</div>
               <div class="pill">USB delivery available</div>
             </div>
+
             <div class="btn-row">
-              <button class="btn primary" data-page="quote">Get a Free Quote</button>
-              <a class="btn secondary" href="tel:2166265242">Call or Text 216-626-5242</a>
-              <button class="btn secondary" data-page="pricing">View Pricing</button>
+              <button class="btn primary" data-page="quote">
+                Get a Free Quote
+              </button>
+              <a class="btn secondary" href="tel:2166265242">
+                Call or Text 216-626-5242
+              </a>
+              <button class="btn secondary" data-page="pricing">
+                View Pricing
+              </button>
             </div>
           </div>
-          
 
-<div class="hero-art">
-  <img src="vintage_family_memories_and_keepsakes.png" alt="Family photos and VHS tape on a table">
-</div>
+          <div class="hero-art">
+            <img src="vintage_family_memories_and_keepsakes.png"
+                 alt="Family photos and VHS tape on a table">
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
-
+    <!-- HOW IT WORKS PAGE -->
     <section class="page" id="how">
       <div class="inner">
         <div class="section-head">
           <h2>How It Works</h2>
-          <p>Easy process, personal service, and no shipping required.</p>
+          <p>
+            Easy process, personal service, and no shipping required
+            in Northeast Ohio or Findlay, Ohio.
+          </p>
         </div>
+
         <div class="cards four">
-          <div class="card"><div class="step-number">1</div><h3>Tell Us What You Have</h3><p>Send a quote request with your photos, albums, or VHS tapes.</p></div>
-          <div class="card"><div class="step-number">2</div><h3>We Review It</h3><p>We follow up with a rough estimate of the cost, and the best way to get started. Final pricing may vary once we review the full project.</p></div>
-          <div class="card"><div class="step-number">3</div><h3>We Digitize Carefully</h3><p>Your items are handled carefully and kept organized.</p></div>
-          <div class="card"><div class="step-number">4</div><h3>You Get Everything Back</h3><p>You receive your originals and your new digital files.</p></div>
+
+          <div class="card">
+            <div class="step-number">1</div>
+            <h3>Tell Us What You Have</h3>
+            <p>
+              Send a quote request with your photos, albums, or VHS tapes
+              and let us know which area you are located in.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">2</div>
+            <h3>We Review It</h3>
+            <p>
+              We follow up with a rough estimate of the cost, and the best
+              way to get started. Final pricing may vary once we review
+              the full project.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">3</div>
+            <h3>We Digitize Carefully</h3>
+            <p>Your items are handled carefully and kept organized.</p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">4</div>
+            <h3>You Get Everything Back</h3>
+            <p>You receive your originals and your new digital files.</p>
+          </div>
+
         </div>
+
         <div style="height:28px"></div>
+
         <div class="cards">
-          <div class="card"><div class="icon">🗂️</div><h3>Family Photo Boxes</h3><p>Perfect for stacks of older family photos.</p></div>
-          <div class="card"><div class="icon">📖</div><h3>Old Albums</h3><p>Keep album photos organized in the same order.</p></div>
-          <div class="card"><div class="icon">📼</div><h3>Home Videos</h3><p>Preserve old VHS memories before tapes wear out.</p></div>
+
+          <div class="card">
+            <div class="icon">🗂️</div>
+            <h3>Family Photo Boxes</h3>
+            <p>Perfect for stacks of older family photos.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">📖</div>
+            <h3>Old Albums</h3>
+            <p>Keep album photos organized in the same order.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">📼</div>
+            <h3>Home Videos</h3>
+            <p>
+              Preserve old VHS memories before tapes wear out.
+              Available seasonally in Northeast Ohio.
+            </p>
+          </div>
+
         </div>
       </div>
     </section>
 
+    <!-- PRICING PAGE -->
     <section class="page" id="pricing">
       <div class="inner">
         <div class="section-head">
           <h2>Simple Pricing</h2>
-          <p>Clear pricing for photos, album photos, VHS tapes, and USB delivery.</p>
+          <p>
+            Clear pricing for Northeast Ohio and Findlay, Ohio.
+            Photo and album digitization is available in both areas;
+            VHS transfers are available seasonally in Northeast Ohio.
+          </p>
         </div>
+
         <div class="cards four">
-          <div class="card price-card"><h3>Loose Photos</h3><div class="big">$0.30</div><p>Per photo at 300 DPI. Good for standard digital copies.</p></div>
-          <div class="card price-card recommended"><span class="badge">Recommended</span><h3>Loose Photos</h3><div class="big">$0.35</div><p>Per photo at 600 DPI. Better for long-term archiving.</p></div>
-          <div class="card price-card"><h3>Bulk Orders</h3><div class="big">-$0.05</div><p>Per photo discount on orders of 500+ photos.</p></div>
-          <div class="card price-card"><h3>VHS Transfer</h3><div class="big">$5</div><p>Per 30 minutes of tape. Great for home movies.</p></div>
-          <div class="card price-card"><h3>Album Removal</h3><div class="big">+$0.20</div><p>Per photo to carefully remove photos from albums.</p></div>
-          <div class="card price-card"><h3>Album Reinsert</h3><div class="big">+$0.10</div><p>Optional per photo service to place photos back.</p></div>
-          <div class="card price-card"><h3>64 GB USB</h3><div class="big">$15</div><p>Preloaded with your digital files.</p></div>
-          <div class="card price-card"><h3>128 GB USB</h3><div class="big">$25</div><p>Best for larger orders.</p></div>
+
+          <div class="card price-card">
+            <h3>Loose Photos</h3>
+            <div class="big">$0.30</div>
+            <p>Per photo at 300 DPI. Good for standard digital copies.</p>
+          </div>
+
+          <div class="card price-card recommended">
+            <span class="badge">Recommended</span>
+            <h3>Loose Photos</h3>
+            <div class="big">$0.35</div>
+            <p>Per photo at 600 DPI. Better for long-term archiving.</p>
+          </div>
+
+          <div class="card price-card">
+            <h3>Bulk Orders</h3>
+            <div class="big">-$0.05</div>
+            <p>Per photo discount on orders of 500+ photos.</p>
+          </div>
+
+          <div class="card price-card">
+            <h3>VHS Transfer</h3>
+            <div class="big">$5</div>
+            <p>
+              Per 30 minutes of tape. Great for home movies.
+              Available seasonally in Northeast Ohio.
+            </p>
+          </div>
+
+          <div class="card price-card">
+            <h3>Album Removal</h3>
+            <div class="big">+$0.20</div>
+            <p>Per photo to carefully remove photos from albums.</p>
+          </div>
+
+          <div class="card price-card">
+            <h3>Album Reinsert</h3>
+            <div class="big">+$0.10</div>
+            <p>Optional per photo service to place photos back.</p>
+          </div>
+
+          <div class="card price-card">
+            <h3>64 GB USB</h3>
+            <div class="big">$15</div>
+            <p>Preloaded with your digital files.</p>
+          </div>
+
+          <div class="card price-card">
+            <h3>128 GB USB</h3>
+            <div class="big">$25</div>
+            <p>Best for larger orders.</p>
+          </div>
+
         </div>
       </div>
     </section>
 
-    
-<section class="page" id="before">
-  <div class="inner">
-    <div class="section-head">
-      <h2>Before & After</h2>
-      <p>See how photo digitization and restoration can improve faded, damaged, or aging family photos.</p>
-    </div>
+    <!-- BEFORE AND AFTER PAGE -->
+    <section class="page" id="before">
+      <div class="inner">
 
-    <div class="before-after-grid">
-      <div class="ba-card">
-        <h3>Red Eye Reduction</h3>
-        <p>Photos with red eye corrected for a cleaner, more natural look.</p>
-        <div class="ba-pair">
-          <div class="ba-slot">
-            <img src="before_dance.jpg" alt="Before red eye reduction">
-            <div class="ba-label">Before</div>
-          </div>
-          <div class="ba-slot">
-            <img src="after_dance.jpg" alt="After red eye reduction">
-            <div class="ba-label">After</div>
-          </div>
+        <div class="section-head">
+          <h2>Before &amp; After</h2>
+          <p>
+            See how photo digitization and restoration can improve faded,
+            damaged, or aging family photos. Available to families in
+            Northeast Ohio and Findlay, Ohio.
+          </p>
         </div>
-      </div>
 
-      <div class="ba-card">
-        <h3>Color Correction</h3>
-        <p>Faded photos corrected with improved color, brightness, and clarity.</p>
-        <div class="ba-pair">
-          <div class="ba-slot">
-            <img src="Yiayia_ORIG.jpg" alt="Before color correction">
-            <div class="ba-label">Before</div>
+        <div class="before-after-grid">
+
+          <div class="ba-card">
+            <h3>Red Eye Reduction</h3>
+            <p>
+              Photos with red eye corrected for a cleaner, more natural look.
+            </p>
+
+            <div class="ba-pair">
+              <div class="ba-slot">
+                <img src="before_dance.jpg" alt="Before red eye reduction">
+                <div class="ba-label">Before</div>
+              </div>
+
+              <div class="ba-slot">
+                <img src="after_dance.jpg" alt="After red eye reduction">
+                <div class="ba-label">After</div>
+              </div>
+            </div>
           </div>
-          <div class="ba-slot">
-            <img src="Yiayia_Fix.jpg" alt="After color correction">
-            <div class="ba-label">After</div>
+
+          <div class="ba-card">
+            <h3>Color Correction</h3>
+            <p>
+              Faded photos corrected with improved color, brightness,
+              and clarity.
+            </p>
+
+            <div class="ba-pair">
+              <div class="ba-slot">
+                <img src="Yiayia_ORIG.jpg" alt="Before color correction">
+                <div class="ba-label">Before</div>
+              </div>
+
+              <div class="ba-slot">
+                <img src="Yiayia_Fix.jpg" alt="After color correction">
+                <div class="ba-label">After</div>
+              </div>
+            </div>
           </div>
+
+          <div class="ba-card">
+            <h3>Tear &amp; Crease Correction</h3>
+            <p>
+              Photos with tears, creases, or marks repaired
+              for a cleaner digital copy.
+            </p>
+
+            <div class="ba-pair">
+              <div class="ba-slot">
+                <img src="before_kitchen.jpg"
+                     alt="Before crease and mark correction">
+                <div class="ba-label">Before</div>
+              </div>
+
+              <div class="ba-slot">
+                <img src="after_kitchen.jpg"
+                     alt="After crease and mark correction">
+                <div class="ba-label">After</div>
+              </div>
+            </div>
+          </div>
+
         </div>
-      </div>
 
-      <div class="ba-card">
-        <h3>Tear & Crease Correction</h3>
-        <p>Photos with tears, creases, or marks repaired for a cleaner digital copy.</p>
-        <div class="ba-pair">
-          <div class="ba-slot">
-            <img src="before_kitchen.jpg" alt="Before crease and mark correction">
-            <div class="ba-label">Before</div>
-          </div>
-          <div class="ba-slot">
-            <img src="after_kitchen.jpg" alt="After crease and mark correction">
-            <div class="ba-label">After</div>
-          </div>
+        <div style="height:28px"></div>
+
+        <div class="card">
+          <h3>Don’t Wait Until Photos Fade More</h3>
+          <p>
+            Old photos can become damaged, lost, or harder to restore
+            over time. Digitizing gives your family a backup before
+            those memories disappear.
+          </p>
         </div>
+
       </div>
-    </div>
+    </section>
 
-    <div style="height:28px"></div>
-    <div class="card">
-      <h3>Don’t Wait Until Photos Fade More</h3>
-      <p>Old photos can become damaged, lost, or harder to restore over time. Digitizing gives your family a backup before those memories disappear.</p>
-    </div>
-  </div>
-</section>
-
-
+    <!-- ABOUT US PAGE -->
     <section class="page" id="about">
       <div class="inner">
+
         <div class="about-grid">
+
           <div class="card">
             <h3>Local Memory Preservation</h3>
-            <p>Delta Digitization was created to help families preserve old photos, albums, and VHS tapes without having to ship them away.</p>
-            <p>These items are personal. They may be the only copy you have of a parent, grandparent, wedding, childhood memory, or home video.</p>
-            <p>Your photos stay close to home, your project is handled with care, and your original items are returned to you.</p>
+
+            <p>
+              Delta Digitization was founded in Northeast Ohio with a
+              mission to help families preserve old photos, albums,
+              and VHS tapes without having to ship them away. We have
+              since expanded into Findlay, Ohio, and are proud to be a
+              locally owned and operated business serving both communities.
+            </p>
+
+            <p>
+              These items are personal. They may be the only copy you
+              have of a parent, grandparent, wedding, childhood memory,
+              or home video.
+            </p>
+
+            <p>
+              Your photos stay close to home, your project is handled
+              with care, and your original items are returned to you.
+            </p>
+
+            <p>
+              Our owner is a student-athlete at the University of Findlay,
+              which allows us to serve the Findlay community during the
+              school year and Northeast Ohio during school breaks and
+              summer. Photo and album digitization is available in Findlay,
+              while VHS transfers are available seasonally in Northeast Ohio.
+            </p>
           </div>
+
           <div class="card">
             <h3>Why Local Matters</h3>
+
             <ul>
               <li>No shipping required</li>
               <li>Personal communication</li>
@@ -656,130 +1063,218 @@ src="https://www.facebook.com/tr?id=1379087847441267&ev=PageView&noscript=1"
               <li>Great for families with boxes of old memories</li>
             </ul>
           </div>
+
         </div>
-      
+
         <div style="height:24px"></div>
 
         <div class="card">
-          <h3>Preserving Northeast Ohio Memories</h3>
-          <p>Northeast Ohio is home to many families who grew up before everything was digital. For a lot of people, their most important memories are still sitting in photo boxes, albums, and old VHS tapes.</p>
-          <p>Those memories can fade, tear, discolor, or become damaged over time. They can also be lost suddenly if there is a flood, fire, move, or other emergency. Once those original photos and tapes are gone, those moments may be impossible to replace.</p>
-          <p>Our goal is to help local families protect those memories before it is too late. We want to make digitizing simple, personal, and local, so people can keep sharing old family photos and videos with children, grandchildren, and future generations.</p>
-          <p>At Delta Digitization, we care about more than just scanning photos. We care about helping families hold on to the people, stories, and moments that made them who they are.</p>
+          <h3>Preserving Memories in Northeast Ohio &amp; Findlay</h3>
+
+          <p>
+            Northeast Ohio and Findlay are home to many families who
+            grew up before everything was digital. For a lot of people,
+            their most important memories are still sitting in photo
+            boxes, albums, and old VHS tapes.
+          </p>
+
+          <p>
+            Those memories can fade, tear, discolor, or become damaged
+            over time. They can also be lost suddenly if there is a
+            flood, fire, move, or other emergency. Once those original
+            photos and tapes are gone, those moments may be impossible
+            to replace.
+          </p>
+
+          <p>
+            Our goal is to help local families protect those memories
+            before it is too late. We want to make digitizing simple,
+            personal, and local, so people can keep sharing old family
+            photos and videos with children, grandchildren, and future
+            generations.
+          </p>
+
+          <p>
+            At Delta Digitization, we care about more than just scanning
+            photos. We care about helping families hold on to the people,
+            stories, and moments that made them who they are.
+          </p>
         </div>
-</div>
+
+      </div>
     </section>
 
-    
-<section class="page" id="quote">
-  <div class="inner">
-    <div class="form-grid">
-      <div class="card">
-        <h3>Request a Free Quote</h3>
-        <p>Tell us what you have, and we’ll follow up with pricing and the best way to get started.</p>
-        <ul>
-          <li>Loose photos</li>
-          <li>Album photos</li>
-          <li>VHS tapes</li>
-          <li>Loose photos and album photos</li>
-          <li>Photos and VHS tapes</li>
-          <li>Not sure yet</li>
-        </ul>
-        <div style="margin-top:22px" class="pills">
-          <div class="pill">Call/Text: 216-626-5242</div>
-          <div class="pill">deltadigitization@gmail.com</div>
+    <!-- FREE QUOTE PAGE -->
+    <section class="page" id="quote">
+      <div class="inner">
+
+        <div class="form-grid">
+
+          <div class="card">
+            <h3>Request a Free Quote</h3>
+
+            <p>
+              Tell us what you have, and we’ll follow up with pricing and
+              the best way to get started. We serve Findlay during the
+              school year and Northeast Ohio during school breaks and
+              summer. VHS transfers are available seasonally in Northeast Ohio.
+            </p>
+
+            <ul>
+              <li>Loose photos</li>
+              <li>Album photos</li>
+              <li>VHS tapes</li>
+              <li>Loose photos and album photos</li>
+              <li>Photos and VHS tapes</li>
+              <li>Not sure yet</li>
+            </ul>
+
+            <div style="margin-top:22px" class="pills">
+              <div class="pill">Call/Text: 216-626-5242</div>
+              <div class="pill">deltadigitization@gmail.com</div>
+            </div>
+
+          </div>
+
+          <div class="form-card">
+            <h2>Free Quote Form</h2>
+
+            <p>
+              Tell us what you have and whether you are in Northeast
+              Ohio or Findlay, Ohio. We’ll follow up with pricing
+              and availability.
+            </p>
+
+            <p class="form-trust-line">
+              Your photos and tapes are handled carefully and never
+              shared. Original items are returned with your completed
+              digital files.
+            </p>
+
+            <form class="quote-form"
+                  action="https://formsubmit.co/deltadigitization@gmail.com"
+                  method="POST">
+
+              <input type="hidden" name="_subject"
+                     value="New Delta Digitization Quote Request">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="form-field">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="Name" required>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="Phone" required>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="Email" required>
+              </div>
+
+              <div class="form-field">
+                <label for="location">Service Area *</label>
+                <select id="location" name="Service Area" required>
+                  <option value="">Select your area</option>
+                  <option>Findlay, Ohio</option>
+                  <option>Northeast Ohio (including Medina)</option>
+                  <option>Other / Nearby Area</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="items">What would you like digitized?</label>
+                <select id="items" name="What would you like digitized?">
+                  <option value="">Select one</option>
+                  <option>Loose photos</option>
+                  <option>Album photos</option>
+                  <option>VHS tapes (seasonal in Northeast Ohio)</option>
+                  <option>Loose photos and album photos</option>
+                  <option>Photos and VHS tapes (VHS seasonal in Northeast Ohio)</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="quantity">
+                  About how many loose photos, album photos,
+                  or VHS tapes do you have?
+                </label>
+
+                <input type="text"
+                       id="quantity"
+                       name="Estimated Quantity"
+                       placeholder="Example: 300 loose photos, 200 album photos, 10 VHS tapes">
+              </div>
+
+              <div class="form-field">
+                <label for="contactTime">Best Day/Time To Contact</label>
+                <input type="text"
+                       id="contactTime"
+                       name="Best Day/Time To Contact"
+                       placeholder="Example: Weekday evenings after 5 PM">
+              </div>
+
+              <div class="form-field">
+                <label for="hearAbout">How Did You Hear Of Us?</label>
+                <select id="hearAbout" name="How Did You Hear Of Us?">
+                  <option value="">Select one</option>
+                  <option>Google</option>
+                  <option>Google Business Profile</option>
+                  <option>Facebook</option>
+                  <option>Referral / Word of Mouth</option>
+                  <option>Flyer</option>
+                  <option>Business Card</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="details">Project Details</label>
+                <textarea id="details"
+                          name="Project Details"
+                          rows="5"
+                          placeholder="Tell us anything helpful about your loose photos, album photos, or VHS tapes."></textarea>
+              </div>
+
+              <button type="submit" class="submit">
+                Submit Quote Request
+              </button>
+
+              <p class="after-submit-note">
+                We’ll review your request and contact you with a rough
+                estimate and next steps.
+              </p>
+
+            </form>
+
+          </div>
+
         </div>
       </div>
-
-      <div class="form-card">
-        <h2>Free Quote Form</h2>
-        <p>Tell us what you have, and we’ll follow up with pricing.</p>
-        <p class="form-trust-line">Your photos and tapes are handled carefully and never shared. Original items are returned with your completed digital files.</p>
-
-        <form class="quote-form" action="https://formsubmit.co/deltadigitization@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New Delta Digitization Quote Request">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-
-          <div class="form-field">
-            <label for="name">Name *</label>
-            <input type="text" id="name" name="Name" required>
-          </div>
-
-          <div class="form-field">
-            <label for="phone">Phone *</label>
-            <input type="tel" id="phone" name="Phone" required>
-          </div>
-
-          <div class="form-field">
-            <label for="email">Email *</label>
-            <input type="email" id="email" name="Email" required>
-          </div>
-
-          <div class="form-field">
-            <label for="items">What would you like digitized?</label>
-            <select id="items" name="What would you like digitized?">
-              <option value="">Select one</option>
-              <option>Loose photos</option>
-              <option>Album photos</option>
-              <option>VHS tapes</option>
-              <option>Loose photos and album photos</option>
-              <option>Photos and VHS tapes</option>
-              <option>Not sure yet</option>
-            </select>
-          </div>
-
-          <div class="form-field">
-            <label for="quantity">About how many loose photos, album photos, or VHS tapes do you have?</label>
-            <input type="text" id="quantity" name="Estimated Quantity" placeholder="Example: 300 loose photos, 200 album photos, 10 VHS tapes">
-          </div>
-
-          <div class="form-field">
-            <label for="contactTime">Best Day/Time To Contact</label>
-            <input type="text" id="contactTime" name="Best Day/Time To Contact" placeholder="Example: Weekday evenings after 5 PM">
-          </div>
-
-          <div class="form-field">
-            <label for="hearAbout">How Did You Hear Of Us?</label>
-            <select id="hearAbout" name="How Did You Hear Of Us?">
-              <option value="">Select one</option>
-              <option>Google</option>
-              <option>Google Business Profile</option>
-              <option>Facebook</option>
-              <option>Referral / Word of Mouth</option>
-              <option>Flyer</option>
-              <option>Business Card</option>
-              <option>Other</option>
-            </select>
-          </div>
-
-          <div class="form-field">
-            <label for="details">Project Details</label>
-            <textarea id="details" name="Project Details" rows="5" placeholder="Tell us anything helpful about your loose photos, album photos, or VHS tapes."></textarea>
-          </div>
-
-          <button type="submit" class="submit">Submit Quote Request</button>
-          <p class="after-submit-note">We’ll review your request and contact you with a rough estimate and next steps.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
   </main>
 
+  <!-- FOOTER -->
   <div class="footer">
     <div>
       <strong>Delta Digitization</strong>
       <p>Photos • Albums • VHS</p>
+      <p>Locally owned &amp; operated in Northeast Ohio and Findlay, Ohio</p>
     </div>
+
     <div class="small-links">
       <button data-page="home">Home</button>
       <button data-page="pricing">Pricing</button>
-      <button data-page="before">Before & After</button>
+      <button data-page="before">Before &amp; After</button>
       <button data-page="quote">Quote</button>
     </div>
   </div>
+
 </div>
 
 <script>
@@ -790,9 +1285,16 @@ const tabs = document.querySelectorAll('.tab');
 function showPage(id){
   pages.forEach(p => p.classList.toggle('active', p.id === id));
   tabs.forEach(t => t.classList.toggle('active', t.dataset.page === id));
-  document.querySelector('.mock-browser').scrollIntoView({behavior:'smooth', block:'start'});
+  document.querySelector('.mock-browser').scrollIntoView({
+    behavior:'smooth',
+    block:'start'
+  });
 }
-buttons.forEach(btn => btn.addEventListener('click', () => showPage(btn.dataset.page)));
+
+buttons.forEach(btn =>
+  btn.addEventListener('click', () => showPage(btn.dataset.page))
+);
 </script>
+
 </body>
 </html>
